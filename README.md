@@ -93,3 +93,100 @@ skalabilna NoSQL baza
 
 Firebase Authentication
 Povezivanje rezultata s korisničkim računima.
+
+
+Wordle-Based Mobile Application – Final Thesis Project
+
+This repository contains the source code of an Android mobile application developed as a final thesis project at the Faculty of Electrical Engineering, Computer Science and Information Technology Osijek.
+The application is an educational adaptation of Wordle, designed to support learning and practicing English vocabulary through themed lessons and multiple game modes.
+
+🎮 Application Overview
+
+The app uses the mechanics of the popular game Wordle, extended with features such as:
+
+vocabulary learning through themed lessons
+
+three game modes (Competitive, Relaxed, Practice)
+
+saving and displaying results using Firebase Firestore
+
+global leaderboard
+
+modern, responsive UI built with Jetpack Compose
+
+Its goal is to provide an interactive, motivating, and flexible learning experience.
+
+🔥 Features
+✔ Three Game Modes
+
+Competitive Mode
+
+limited time
+
+scoring based on correctly guessed words
+
+hint and skip options with score penalties
+
+ability to save results to the leaderboard
+
+Relaxed Mode
+
+no time limit
+
+scoring based on attempts and hint usage
+
+Practice Mode
+
+no scoring
+
+ideal for unrestricted vocabulary practice
+
+✔ Lesson and Difficulty Selection
+
+The app offers multiple themed lessons (e.g., Cloud Computing, Robots and AI, Cybersecurity).
+Available difficulty levels:
+
+Beginner – words up to 6 letters
+
+Intermediate – words longer than 6 letters
+
+✔ Wordle-Style Visual Feedback
+
+🟩 correct letter in the correct position
+
+🟨 correct letter in the wrong position
+
+⬛ letter not present in the word
+
+✔ Additional Features
+
+Hint — reveals a letter with a score penalty
+
+Skip — skips the current word
+
+Finish — manually end the game
+
+Leaderboard — view the best scores
+
+Settings — basic application settings
+
+🛠 Technologies Used
+
+Kotlin (1.9.24)
+Primary programming language for Android app development.
+
+Jetpack Compose (BoM 2025.01.00)
+Declarative UI framework for building modern Android interfaces.
+
+Firebase Cloud Firestore (24.10.3)
+
+stores lessons and vocabulary
+
+handles saving and retrieving game results
+
+real-time updates
+
+scalable NoSQL database
+
+Firebase Authentication
+Used for identifying users and associating results with accounts.
