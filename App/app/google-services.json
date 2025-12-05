@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983167163286",
+    "project_id": "wordle-zavrsnirad",
+    "storage_bucket": "wordle-zavrsnirad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983167163286:android:ddb1e4a826057c572fdbb7",
+        "android_client_info": {
+          "package_name": "com.example.wordle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv44TUKNF3HCxOGp6g8s0mIIYRM8RdEkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
